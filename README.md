@@ -2,9 +2,9 @@
 
 End-to-end machine learning web app that predicts used-car resale prices from Quikr listings using **scikit-learn** and **Flask**.
 
-- **Live Demo:** _add your Render/Railway URL here_
+- **Live Demo:** https://quickr-car-price-predictor.onrender.com/
 
-![App Screenshot](assets/screenshot.png)
+![App Screenshot](assets/image.png)
 
 ## Dataset & Cleaning
 - Raw dataset: `quikr_car.csv` (**892 rows**)
